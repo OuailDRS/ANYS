@@ -1,0 +1,55 @@
+﻿# ========================================
+# Annys Backend - .gitignore
+# ========================================
+
+# === Python cache ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+*.whl
+*.so
+
+# === Virtual environment ===
+.venv/
+venv/
+env/
+ENV/
+
+# === Environment ===
+.env
+!.env.example
+
+# === IDE ===
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === Data ===
+data/
+*.db
+*.sqlite3
+
+# === Hugging Face cache ===
+.cache/
+hf_cache/
+
+# === Testing ===
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# === Logs ===
+*.log
+logs/
+
+# === Jupyter ===
+.ipynb_checkpoints/
